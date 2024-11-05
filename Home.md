@@ -1,4 +1,9 @@
 Welcome to the projetodataops wiki!
 
-Teste Bruna
-Teste 2 Bruna
+Insights: 
+
+1. Visão de valores por CPF do portador
+2. Visão de valores por estabelecimento (CPF/Nome favorecido)
+3. Visão por períodos (ou governos diferentes)
+
+
