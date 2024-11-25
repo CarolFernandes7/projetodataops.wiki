@@ -1,4 +1,5 @@
 ***Sprint 1: Meta e Resultados***
+
 Metas
 Definição do escopo do projeto;
 Definição da base de dados;
@@ -16,6 +17,7 @@ Nenhum.
 
 
 ***Sprint 2: Meta e Resultados***
+
 Metas:
 Tratamento dos dados;
 Definição das visões a serem criadas no Streamlit;
@@ -33,6 +35,7 @@ Replanejamento
 Transferir para a Sprint 3 a parte do desenvolvimento faltante.
 
 ***Sprint 3: Meta e Resultados***
+
 Metas:
 Finalizar o desenvolvimento;
 Tirar dúvidas com o professor da disciplina;
