@@ -6,7 +6,8 @@ Definição da base de dados;
 Definição das ferramentas;
 Testes iniciais.
 
-Resultados
+*Resultados*
+
 Metas alcançadas: o projeto foi iniciado a partir das discussões em grupo que definiram o escopo, a base de dados e as ferramentas a serem utilizadas.
 
 Dificuldades Encontradas
